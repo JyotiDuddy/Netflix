@@ -1,15 +1,19 @@
 
-import './App.css';
 
+import "./App.css"
+import Body from './components/Body';
+import {Provider} from "react-redux";
+import { appStore } from './utilis/appStore';
+  
 function App() {
   return (
-    <div className="App">
-<h1 className="text-3xl font-bold underline text-blue-300">
-      Hello world!
-    </h1>
 
-     Namaste React Everyone, Lets build Netflix Gpt
-    </div>
+    <Provider store={appStore}> 
+    <Body/>
+    </Provider>
+
+    
+
   );
 }
 export default App
